@@ -91,5 +91,28 @@ example.fa = "Example Database"
 > All the database items would be shown in a selection list. If you want to group your databases (For example, group by animal, plant, fungi, ...), you can add this setting. The keys should be **database names** and must be simple words (avoiding any special characters), and the values can be any descriptive words.
 
 # Test
+A test database (including two sequences) has already been placed in the `test_data` directory. Copy all the five files to your database directory specified in `config.ini` (See above).
+## Test Primer Design
+1. Select the template database: Example Database
+2. Input Sites:
+```bash
+seq1 200 10
+seq1 400 10
+```
+3. Select the checking database: Example Database
+4. Run (time costs: ~2s)
 
+If you see results like this, then it is OK
+> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Design.png)
+## Test Specificity Check
+1. Input Primer sequences:
+```bash
+P1 CTTCTGCAATGCCAAGTCCAG   GTGGTGAAGGGTCGGTTGAA
+P2 ACCAAACCCCAGAGTCAATTAA  TCTATCTATTGCACTGCCTGTTG
+```
+2. Select the checking database: Example Database
+3. Run (time costs: ~0.5s) 
+
+If you see results like this, then it is OK
+> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Check.png)
 # Database Preparation
