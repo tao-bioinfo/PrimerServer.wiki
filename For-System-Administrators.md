@@ -129,3 +129,7 @@ $ makeblastdb -dbtype nucl -in genome.fa
 ```
 After this finished, you can add alias to your `config.ini`. (See above).
 
+
+# About the save directory
+Each result saved by users would be created as a HTML file in the `save` directory. As a System Administrator, you can delete files such as those too old (for example, ten years ago, :smile:). Files deleted by system administrators would represented as a :negative_squared_cross_mark: mark such as:
+> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Save-delete.png)
