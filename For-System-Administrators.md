@@ -52,7 +52,7 @@ useCPU = 20
 ```bash
 showInfo = false
 ```
-> Whether to show detailed inforamtion of your server on the web UI. If you are deploying a product app, please turn it to false.
+> Whether to show detailed information of your server on the web UI. If you are deploying a product app, please turn it to false.
 ![]( https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-showInfo-false.png) <br/>
 If you are deploying a developing or intranet app, you can turn it to true.
 ![]( https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-showInfo-true.png)
@@ -62,7 +62,33 @@ removeTmp = true
 ```
 > Whether to delete the tempory files after users closing the window. If you want to debug, please turn it to false.
 
-## Optional
+## Optional (The default values are usually OK)
+```bash
+limitSite = 100
+```
+> The maximum number of input sites in a single run when design primers. Lower it if your server is poor.
+```bash
+limitPrimer = 1000
+```
+> The maximum number of input primers in a single run when directly checking specificity. Lower it if your server is poor.
+```bash
+limitDatabase = 4
+```
+> The maximum number of selected databases when doing specificity checking. Lower it if your server is poor.
+```bash
+; Database Alias
+[Database.Cateogry1]
+File1 = "Alias1"
+File2 = "Alias2"
+
+[Database.Cateogry2]
+File3 = "Alias3"
+File4 = "Alias4"
+
+[Database.Example]
+example.fa = "Example Database"
+```
+> All the database items would be shown in a selection list. If you want to group your databases (For example, group by animal, plant, fungi, ...), you can add this setting. The keys should be **database names** and must be simple words (avoiding any special characters), and the values can be any descriptive words.
 
 # Test
 
