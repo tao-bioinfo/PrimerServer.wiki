@@ -116,3 +116,10 @@ P2 ACCAAACCCCAGAGTCAATTAA  TCTATCTATTGCACTGCCTGTTG
 If you see results like this, then it is OK
 > ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Check.png)
 # Database Preparation
+To prepare new databases, you need a FASTA file containing the genome (or cDNA) sequences. Place it in your database directory specified in `config.ini` (See above). Then:
+```bash
+$ samtools faidx genome.fa
+$ makeblastdb -dbtype nucl -in genome.fa
+```
+After this finished, you can add alias to your `config.ini`. (See above).
+
