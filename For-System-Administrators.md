@@ -22,7 +22,7 @@ $ sudo chgrp apache save
 $ sudo chmod 775 save
 ```
 > For other HTTP server (such as Nigix) or other Linux distribution (such as Ubuntu), please refer to their documents
-3. Copy the configuration file as **`config.ini`** and do some necessary configuration (see below).
+3. Copy the configuration file as **`config.ini`** and do some necessary [configuration](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators#configuration).
 ```bash
 $ cp config.sample.ini config.ini
 ```
