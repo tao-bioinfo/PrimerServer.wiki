@@ -115,6 +115,12 @@ P2 ACCAAACCCCAGAGTCAATTAA  TCTATCTATTGCACTGCCTGTTG
 
 If you see results like this, then it is OK
 > ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Check.png)
+
+## Test Result Saving
+After running, click the save icon in the bottom. A modal would pop out to confirm your results. After confirmation, you would be taken to the result's page. If you see a table like this, then it is OK
+> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-Test-Save.png)
+
+
 # Database Preparation
 To prepare new databases, you need a FASTA file containing the genome (or cDNA) sequences. Place it in your database directory specified in `config.ini` (See above). Then:
 ```bash
