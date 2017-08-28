@@ -62,8 +62,15 @@ This is some paramters for the `blastn` program in NCBI BLAST+. Usually the defa
 #### Setting Experimental Conditions
 Setting these parameters according to your experimental conditions.
 
+## Run
+A progress window indicating the BLAST process (the main time-consuming process) would be shown when running the app. Users can click button to stop the process if they feel it too long to finish.
+![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-progress.png)
+
 ## Result
 ### View Results
+#### Sites
+Each site is listed in a collapsible panel. By default, the first panel is expanded and the others are collapsed. Users can expand the panel to see the obtained primers for each site. If a site contains unique primers, a tick is marked in the panel title. In the bottom, there are several options to save the results. Users can either download as text files to their local devices or save the graphic HTML results in PrimerServer.
+#### Primers
 ### Save Results
 
 
