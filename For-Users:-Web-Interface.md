@@ -47,9 +47,21 @@ For each site, you should give these items (seperated by spaces):
 * Max Product Size (Optional)
 
 ### Setting Primer Paramters
-These parameters are the same as those in [Primer3](http://primer3.sourceforge.net/primer3_manual.htm).
+These parameters are the same as those in [Primer3](http://primer3.sourceforge.net/primer3_manual.htm). Default ones are enough in most situations.
 
 ### Setting Specificity-Checking Paramters
+#### Filter Parameters
+* Checking Prodcut Size (bp): setting this according to your case. Amplicons within this size range are reported.
+* Min. Tm Difference: Amplicons within this Tm range are reported.
+> If an oligonucleotide binds perfactly to the template, the Tm (melting temperature) value is the highest. Mismatches would lower down the Tm value. The more mismatches, the lower Tm value.
+* Max. Primers Return Number: In the final report, PrimerServer would report this number of primers for each site.
+* Filter with 3' End Validation: If true, PrimerServer would not report amplicons with 3' end mistach to the template. 
+* Max. Amplicons Return Per Primer: Some primers might have thousands of amplicons :fearful: (for example, primers locating in the repeat elements), PrimerServer would report this number of amplicons.
+#### Setting BLAST
+This is some paramters for the `blastn` program in NCBI BLAST+. Usually the default values are engough. Adjusting them if need.
+#### Setting Experimental Conditions
+Setting these parameters according to your experimental conditions.
+
 ## Result
 ### View Results
 ### Save Results
