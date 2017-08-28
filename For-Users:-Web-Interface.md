@@ -31,7 +31,7 @@ Carefully setting your product size range. They would be applied to all of the s
 #### Input Sites
 One site per line. Usually you can not input too many sites. The [upper limit](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#optional-the-default-values-are-usually-ok) is controlled by the system administor. In the demo server, the upper limit is 100.
 For each site, you should give these items (seperated by spaces):
-* Template sequence ID :exclamation:: It must be exactly the same as those defined in the database.
+* Template sequence ID (:exclamation: Required): It must be exactly the same as those defined in the database.
 > Two ways to see the available ID format: 
 > * In the selection menu, there would be examples of the sequence IDs. ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-siteID.png)
 > * By clicking the :question: icon, you can see the help modal including a list of databases. Click the item to download available IDs. ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-siteID-list.png)  
@@ -41,9 +41,14 @@ For each site, you should give these items (seperated by spaces):
 > seq2	564
 > ```
 > Columns are: ID; length
-
+* Position (1-based, Optional, if absent, setting as 1)
+* Region Length (Optional, if absent, setting as 1)
+* Min Product Size (Optional)
+* Max Product Size (Optional)
 
 ### Setting Primer Paramters
+These parameters are the same as those in [Primer3](http://primer3.sourceforge.net/primer3_manual.htm).
+
 ### Setting Specificity-Checking Paramters
 ## Result
 ### View Results
