@@ -23,9 +23,11 @@ Select one of the template you need.
 * Include Region: This corresponds to the `SEQUENCE_INCLUDED_REGION` tag in Primer3. In this category, users would define a large region (usually the whole template) and all primer pairs are picked within this region. Possible usage: quantifying specific products such as qRT-PCR
 > ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-typeB.png)
 * Force 3' End: This corresponds to the `SEQUENCE_FORCE_LEFT_END` and `SEQUENCE_FORCE_RIGHT_END` tag in Primer3. In this situation, users would define a single-base position and all left or right primers are forced to place their 3' ends to this position. Possible usage: genotyping for SNP sites.
-> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-typeC.png)
+> ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-typeC.png) This type must be used in caution. A single mis-match in the 3' end might not certainly block the alternative allele. [Additional mismatches](https://doi.org/10.1186/1746-4811-8-34) within the three bases closest to the SNP site should be manually introduced after you get the primer sequences.
 
 #### Product Size
+Carefully setting your product size range. They would be applied to all of the sites. If you want to give different size ranges to different sites, it is better to set them in the Input Sites.
+
 #### Input Sites
 ### Setting Primer Paramters
 ### Setting Specificity-Checking Paramters
