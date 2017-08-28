@@ -78,7 +78,13 @@ It includes two parts: an interactive graph indicating positions of the target r
 ### Save Results
 In the bottom, there are several options to save the results. Users can either download as text files to their local devices or save the graphic HTML results in PrimerServer.
 #### Download File
+Available options are:
+* Primer: Unique Hit - Only download primers having single amplicon
+* Primer: all Hits - Download all primers 
+* Best Primer per Site - Only download the best primer within one site
+* All Primers per Site - Download all primers within one site
 #### Save HTML Results
+
 
 # Check Only
 ## Input
