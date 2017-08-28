@@ -22,7 +22,7 @@ $ sudo chgrp apache save
 $ sudo chmod 775 save
 ```
 > For other HTTP server (such as Nigix) or other Linux distribution (such as Ubuntu), please refer to their documents
-3. Copy the configuration file as **`config.ini`** and do some necessary [configuration](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators#configuration).
+3. Copy the configuration file as **`config.ini`** and do some necessary [configuration](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#configuration).
 ```bash
 $ cp config.sample.ini config.ini
 ```
@@ -91,7 +91,7 @@ example.fa = "Example Database"
 > All the database items would be shown in a selection list. If you want to group your databases (For example, group by animal, plant, fungi, ...), you can add this setting. The keys should be **database names** and must be simple words (avoiding any special characters), and the values can be any descriptive words.
 
 # Test
-A test database (including two sequences) has already been placed in the `test_data` directory. Copy all the five files to your database directory specified in the [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators#mandatory) `config.ini`
+A test database (including two sequences) has already been placed in the `test_data` directory. Copy all the five files to your database directory specified in the [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#mandatory) `config.ini`
 ## Test Primer Design
 1. Select the template database: Example Database
 2. Input Sites:
@@ -122,12 +122,12 @@ After running, click the save icon in the bottom. A modal would pop out to confi
 
 
 # Database Preparation
-To prepare new databases, you need a FASTA file containing the genome (or cDNA) sequences. Place it in your database directory specified in the [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators#mandatory) `config.ini`. Then:
+To prepare new databases, you need a FASTA file containing the genome (or cDNA) sequences. Place it in your database directory specified in the [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#mandatory) `config.ini`. Then:
 ```bash
 $ samtools faidx genome.fa
 $ makeblastdb -dbtype nucl -in genome.fa
 ```
-After this finished, you can add alias to your [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators#mandatory) `config.ini`.
+After this finished, you can add alias to your [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#mandatory) `config.ini`.
 
 
 # About the save directory
