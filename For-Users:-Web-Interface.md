@@ -62,6 +62,13 @@ This is some paramters for the `blastn` program in NCBI BLAST+. Usually the defa
 #### Setting Experimental Conditions
 Setting these parameters according to your experimental conditions.
 
+### Select Checking Databases (Background)
+Usually you would select background database that is the same as template database. However multiple selection is allowable.
+#### Main Checking Database
+PrimerServer would remember the order of your selection. If multiple background databases are selected, the first (marked with :star:) is regarded as the **main database**. That is, a primer would be treated as specific if it has only one amplicon in the **main database**, regardless of others
+#### Number of Databases
+The maximum number of selected databases is controlled by the system admin. For the demo server, this number is 4.
+
 ## Run
 A progress window indicating the BLAST process (the main time-consuming process) would be shown when running the app. Users can click button to stop the process if they feel it too long to finish.
 ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-progress.png)
