@@ -69,8 +69,12 @@ A progress window indicating the BLAST process (the main time-consuming process)
 ## Result
 ### View Results
 #### Sites
-Each site is listed in a collapsible panel. By default, the first panel is expanded and the others are collapsed. Users can expand the panel to see the obtained primers for each site. If a site contains unique primers, a tick is marked in the panel title. In the bottom, there are several options to save the results. Users can either download as text files to their local devices or save the graphic HTML results in PrimerServer.
+Each site is listed in a collapsible panel. By default, the first panel is expanded and the others are collapsed. Users can expand the panel to see the obtained primers for each site. If a site contains unique primers, a tick is marked in the panel title. 
+![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-viewsite.png)
 #### Primers
+It includes two parts: an interactive graph indicating positions of the target region and its primers; and a list showing all the primers. Primers are sorted and ranked by the number of their possible PCR amplicons and then by the penalty score from Primer3.
+![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-viewprimer.png)
+
 ### Save Results
 
 
