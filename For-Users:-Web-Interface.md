@@ -76,8 +76,12 @@ It includes two parts: an interactive graph indicating positions of the target r
 ![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-viewprimer.png)
 
 ### Save Results
-
+In the bottom, there are several options to save the results. Users can either download as text files to their local devices or save the graphic HTML results in PrimerServer.
+#### Download File
+#### Save HTML Results
 
 # Check Only
 ## Input
 ## Result
+
+# Manage Saved Results
