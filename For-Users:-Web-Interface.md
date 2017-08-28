@@ -91,7 +91,7 @@ Available options are:
 * Best Primer per Site - Only download the best primer within one site
 * All Primers per Site - Download all primers within one site
 #### Save HTML Results
-
+After running, click the save icon in the bottom (You can input titles). A modal would pop out to confirm your results. After confirmation, you would be taken to the [result's page](https://github.com/billzt/PrimerServer/wiki/For-Users:-Web-Interface#manage-saved-results).
 
 # Check Only
 ## Input
