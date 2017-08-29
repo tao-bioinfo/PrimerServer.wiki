@@ -37,5 +37,25 @@ PrimerServerOutput
 Usually, users can get their needed primers in the file `primer.final.result.txt`
 
 # Check Only
+The script `pipeline_check.pl` corresponds to this module. See `perldoc pipeline_check.pl` to get full documents.
 ## Parameters
-## Results
+Most parameters corresponds to the web interface and can be self-explained in the POD.
+## Test and Results
+In the `test_data` directory, create a file `query.dat`:
+```
+P1 CTTCTGCAATGCCAAGTCCAG   GTGGTGAAGGGTCGGTTGAA
+P2 ACCAAACCCCAGAGTCAATTAA  TCTATCTATTGCACTGCCTGTTG
+```
+Run:
+```bash
+pipeline_check.pl --input=query.dat --db=example.fa
+```
+After finished, it would create an output directory `PrimerServerOutput` including all results:
+```
+PrimerServerOutput
+  |
+  |-- specificity.check.result.txt (similar as query.dat, but adding amplicon numbers)
+  |-- specificity.check.result.amplicon (list all the amplicons for each primer)
+  |-- result.specificity.check/ (List the raw alignments of primers and templates) 
+```
+Usually, users can get their needed primers in the file `specificity.check.result.txt`
