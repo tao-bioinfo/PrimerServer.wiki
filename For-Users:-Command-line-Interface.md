@@ -58,4 +58,4 @@ PrimerServerOutput
   |-- specificity.check.result.amplicon (list all the amplicons for each primer)
   |-- result.specificity.check/ (List the raw alignments of primers and templates) 
 ```
-Usually, users can get their needed primers in the file `specificity.check.result.txt`
+Usually, users can get the specificity-checking results in the file `specificity.check.result.txt`
