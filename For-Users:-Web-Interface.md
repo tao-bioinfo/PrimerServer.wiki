@@ -107,3 +107,5 @@ After running, click the save icon in the bottom (You can input titles). A modal
 ## Result
 This is the same as the [first module](https://github.com/billzt/PrimerServer/wiki/For-Users:-Web-Interface#result), except that the graph of primer positions is absent in this module.
 # Manage Saved Results
+Here lists all the users’ saved results sorted by the time when they were saved. The name lists are stored in the user’s browser while the corresponding HTML files are saved in the server-side. A status column is shown for each row, indicating whether the previously saved results are still available :heavy_check_mark: or not :heavy_multiplication_x: (Results saved long ago might be removed by the server administrator). In addition, users can also select and remove rows they no longer needed by themselves.
+![](https://raw.githubusercontent.com/billzt/figure/master/PrimerServer-UI-save.png)
