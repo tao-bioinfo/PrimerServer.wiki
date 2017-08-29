@@ -95,6 +95,15 @@ After running, click the save icon in the bottom (You can input titles). A modal
 
 # Check Only
 ## Input
+* Input Primer Sequences: One **primer group** per line. A **primer group** represents an individual PCR system. Usually it includes two primer sequences (a forward one and a reverse one). However multiple primers for multiplex PCR is also allowable. For each **primer group**, you should give these items (seperated by spaces):
+  * Site ID (arbitrary ID)
+  * Primer Rank (Integer, Optional, if absent, setting as 1) 
+  * Primer Seq 1
+  * Primer Seq 2
+  * ......
+> Even if only two primers (F and R) in a group, there are four combinations to form amplicons: F+F, F+R, R+F, R+R
+* Select Checking Databases (Background)
+  * This is the same as the [first module](https://github.com/billzt/PrimerServer/wiki/For-Users:-Web-Interface#select-checking-databases-background).
 ## Result
-
+This is the same as the [first module](https://github.com/billzt/PrimerServer/wiki/For-Users:-Web-Interface#result), except that the graph of primer positions is absent in this module.
 # Manage Saved Results
