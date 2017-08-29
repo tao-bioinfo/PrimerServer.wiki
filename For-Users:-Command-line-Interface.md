@@ -1,4 +1,5 @@
 # Installation
+Before installation, make sure you meet these [requirements](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#software).
 Clone or download the source code. Add the `script` directory to your system PATH.
 > WARNING: Don't copy any script out of the directory to run it.
 # Design & Check
