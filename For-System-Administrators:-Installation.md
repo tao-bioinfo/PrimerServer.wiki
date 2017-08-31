@@ -41,6 +41,7 @@ makeblastdb = "/path/to/makeblastdb"
 ```bash
 database = "/path/to/db"
 ```
+< For tests, you can copy the example files in directory `test_data` to `/path/to/db`. In order to learn how to build your own BLAST database, [see below](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#database-preparation).
 ## Recommend
 * System Configuration
 ```bash
