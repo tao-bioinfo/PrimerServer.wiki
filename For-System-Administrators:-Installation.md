@@ -128,7 +128,7 @@ To prepare new databases, you need a FASTA file containing the genome (or cDNA) 
 $ samtools faidx genome.fa
 $ makeblastdb -dbtype nucl -in genome.fa
 ```
-After this finished, you can add alias to your [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#mandatory) `config.ini`.
+After this finished, you can add alias to your [file](https://github.com/billzt/PrimerServer/wiki/For-System-Administrators:-Installation#optional-the-default-values-are-usually-ok) `config.ini`.
 
 
 # About the save directory
